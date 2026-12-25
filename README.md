@@ -41,28 +41,31 @@ I build multi-agent systems and LLM-powered products people can actually use.
 - 🏆 &nbsp;**Featured Builder & National Finalist** — AI Builders Hackathon, *Outskill × OpenAI* (May 2026), for BlindSpot AI
 - 🏆 &nbsp;**Hackathon Finalist** — *Devnovate*, finals hosted at Microsoft (Oct 2025); built the ML / computer-vision side
 
-### Tech stack
+### Core stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,react,nodejs,supabase,cloudflare,git,github&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,cpp,git,github&theme=dark" alt="Core stack" />
 
 <br />
 
-`Python` · `TypeScript` · `JavaScript` · `C++` · `React` · `Node.js` · `Supabase` · `Cloudflare` · `LLM APIs`
+`Python` · `C++` · `Git` · `GitHub` · `LLM APIs` · `AI Orchestration`
+
+<br />
+
+<sub>Projects built with: TypeScript · React · Node.js · Supabase · Cloudflare</sub>
 
 </div>
 
-### GitHub activity
+### Contribution snake
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Krish-2407&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-2407&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="170" alt="Top languages" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Krish-2407&custom_title=Contribution%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area_color=1f6feb&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krish-2407/Krish-2407/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Krish-2407/Krish-2407/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Krish-2407/Krish-2407/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
